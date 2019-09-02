@@ -1,0 +1,1 @@
+Hello! this is a side project which is kind of redundant considering the sheer number of people who seem to have already attempted just this, but i'm re-inventing a raycaster just for fun, and perhaps even to fill any gaps left by similar projects if i'm lucky.
